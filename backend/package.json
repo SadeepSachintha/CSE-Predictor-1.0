@@ -18,7 +18,7 @@
         "postcss": "^8.5.33",
         "pusher-js": "^8.5.0",
         "tailwindcss": "^4.3.3",
-        "vite": "^7.3.7"
+        "vite": "^7.3.8"
     },
     "dependencies": {
         "lightweight-charts": "^5.1.0"
